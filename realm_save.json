@@ -1,0 +1,51 @@
+{
+    "name": "skyan",
+    "class": "Mage",
+    "level": 1,
+    "exp": 0,
+    "hp": 103,
+    "max_hp": 105,
+    "mana": 150,
+    "max_mana": 150,
+    "attack": 30,
+    "defense": 8,
+    "crit_chance": 12,
+    "crit_damage": 1.75,
+    "gold": 100,
+    "weapon": "Apprentice Wand",
+    "armor": null,
+    "potions": {
+        "Small Health Potion": 0,
+        "Health Potion": 0,
+        "Large Health Potion": 0,
+        "Greater Health Potion": 0,
+        "Small Mana Potion": 0,
+        "Mana Potion": 0,
+        "Large Mana Potion": 0,
+        "Greater Mana Potion": 0,
+        "Mixed Potion": 0,
+        "Greater Mixed Potion": 0,
+        "Attack Tonic": 0,
+        "Greater Attack Tonic": 0,
+        "Defense Elixir": 0,
+        "Greater Defense Elixir": 0,
+        "Critical Focus": 0
+    },
+    "inventory": {
+        "weapons": [
+            "Apprentice Wand"
+        ],
+        "armors": [],
+        "materials": [],
+        "quest_items": []
+    },
+    "enemies_defeated": 0,
+    "bosses_defeated": 0,
+    "unlocked_region": 0,
+    "play_time_seconds": 30,
+    "buff_attack": 0,
+    "buff_defense": 0,
+    "buff_crit": 0,
+    "defeated_boss_levels": [],
+    "collected_rare_items": []
+}
